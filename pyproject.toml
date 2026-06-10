@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bombastic-bot"
+version = "0.1.0"
+description = "A for-fun meme trading bot for NYSE American (Alpaca paper trading)."
+requires-python = ">=3.11"
+dependencies = [
+    "alpaca-py>=0.33.0",
+    "anthropic>=0.69.0",
+    "python-dotenv>=1.0.0",
+    "yfinance>=0.2.40",
+]
+
+[project.scripts]
+bombastic-bot = "bombastic_bot.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
